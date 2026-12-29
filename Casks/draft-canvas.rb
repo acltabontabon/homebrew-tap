@@ -1,9 +1,9 @@
 cask "draft-canvas" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.0.1"
-  sha256 arm:   "fea3ff4593a7286b34c4c4b545e703fb13098e7d68e2ad75a705efc1017c6f3a",
-         intel: "3500e96a6f67edf67776965a555e2fb5d914f75ab5092fa8a4f462dba158efb8"
+  version "2.1.0"
+  sha256 arm:   "faaa3bf7e0a841b16e34d1abd5f79cd74538cbb65c2e1e5521c477f8f569f714",
+         intel: "c1a4631f41fd84164b5d551c2b42cca939c6c087ef903fee50b3b75a612c8aed"
 
   url "https://github.com/acltabontabon/draft-canvas/releases/download/v#{version}/Draft-Canvas_#{version}_macOS_#{arch}.dmg"
   name "Draft Canvas"
