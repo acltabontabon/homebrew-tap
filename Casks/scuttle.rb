@@ -1,14 +1,14 @@
 cask "scuttle" do
   arch arm: "apple-silicon", intel: "intel"
 
-  version "0.2.0"
-  sha256 arm:   "25aa601f26452ea63c6f8e52d859733c77185831f5eec635207796bd95c0b8ba",
-         intel: "fe414845a4e51ec06b906c17a474ee824f8e033c695c106a36b652997e17e221"
+  version "0.3.0"
+  sha256 arm:   "d7e1e3d3768fddf9845e62b96fcaf75258c9681d56e5fa6801eac9515ec0db38",
+         intel: "79fc74683cb0a03c2e3fc573c1e541e3908ba120a5810706494b232a2d5cb5e3"
 
   url "https://github.com/acltabontabon/scuttle/releases/download/v#{version}/Scuttle-#{version}-macos-#{arch}.dmg"
   name "Scuttle"
   desc "Find scattered files, organize them, and review cleanup with a way back"
-  homepage "https://acltabontabon.com/scuttle/"
+  homepage "https://scuttle.aclt.dev/"
 
   livecheck do
     url :url

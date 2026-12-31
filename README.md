@@ -26,7 +26,7 @@ brew install --cask acltabontabon/tap/habi
 
 [Source & releases ↗](https://github.com/acltabontabon/habi)
 
-### [Scuttle](https://acltabontabon.com/scuttle/)
+### [Scuttle](https://scuttle.aclt.dev/)
 
 Organize scattered files and review cleanup with a recoverable drawer.
 
