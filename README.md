@@ -28,7 +28,7 @@ brew install --cask acltabontabon/tap/habi
 
 ### [Scuttle](https://scuttle.aclt.dev/)
 
-Organize scattered files and review cleanup with a recoverable drawer.
+Find stale builds and abandoned caches, and clean them up with a way back.
 
 ```sh
 brew install --cask acltabontabon/tap/scuttle
@@ -62,7 +62,7 @@ brew upgrade --cask --greedy acltabontabon/tap/draft-canvas
 
 Replace `draft-canvas` with `habi` or `scuttle` as needed.
 
-**Uninstall.** Run `brew uninstall --cask acltabontabon/tap/draft-canvas` to remove the app. A normal uninstall preserves your data: Draft Canvas diagrams and recovery data, Habi’s skills and journal, and Scuttle’s drawer, history, and settings.
+**Uninstall.** Run `brew uninstall --cask acltabontabon/tap/draft-canvas` to remove the app. A normal uninstall preserves your data: Draft Canvas diagrams and recovery data, Habi’s skills and journal, and Scuttle’s quarantine, history, and settings.
 
 **Support.** [Report installation problems here](https://github.com/acltabontabon/homebrew-tap/issues/new), with the command, error output, app version, macOS version, and Mac architecture. For app behavior or ideas, use the app’s source repository above.
 

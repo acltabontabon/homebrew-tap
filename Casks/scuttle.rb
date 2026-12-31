@@ -7,7 +7,7 @@ cask "scuttle" do
 
   url "https://github.com/acltabontabon/scuttle/releases/download/v#{version}/Scuttle-#{version}-macos-#{arch}.dmg"
   name "Scuttle"
-  desc "Find scattered files, organize them, and review cleanup with a way back"
+  desc "Intelligent disk cleanup for developers"
   homepage "https://scuttle.aclt.dev/"
 
   livecheck do
@@ -24,6 +24,6 @@ cask "scuttle" do
     Scuttle is ad-hoc signed and not notarized by Apple. Open Scuttle once, then
     System Settings > Privacy & Security > Open Anyway if prompted.
     Homebrew preserves Gatekeeper checks. Scuttle updates itself with signed updates.
-    Uninstalling this cask leaves your drawer, organization history and settings alone.
+    Uninstalling this cask leaves your quarantine, history and settings alone.
   EOS
 end
